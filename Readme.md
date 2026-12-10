@@ -1,11 +1,11 @@
 ## Target Users
-- الطلاب في كل الفرق الدراسية
-- أعضاء هيئة التدريس اللي عايزين يشاركوا مصادر إضافية
-- فريق الدعم الفني (IT) بالكلية المسؤول عن إدارة المنصة
+- Students across all academic years
+- Faculty members who want to share additional resources
+- The university's IT support team responsible for managing the platform
 
 ## Benefits
-- توفير الوقت والمجهود بدل التنقل الشخصي لجمع المواد من أماكن متفرقة
-- سهولة الوصول للمواد الدراسية في أي وقت ومن أي جهاز (موبايل، لابتوب، تابلت)
-- تنظيم أفضل للملفات بدل ما تتبعثر بين جروبات واتساب وإيميلات مختلفة
-- تقليل فرصة ضياع أو فقدان المحاضرات والملازم المهمة
-- سهولة البحث عن مادة معينة بدل الدوران بين مجموعات كتير
+- Saves time and effort instead of personally collecting materials from different places
+- Easy access to course materials anytime, from any device (mobile, laptop, tablet)
+- Better file organization instead of scattering them across WhatsApp groups and emails
+- Reduces the chance of losing important lectures and notes
+- Easier to find a specific subject's materials instead of searching through many groups
